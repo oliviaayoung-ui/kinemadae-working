@@ -1,0 +1,35 @@
+# Caches / bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.cache/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Local checkpoints / data (must be re-downloaded on target machine)
+checkpoints/
+data/
+panda70m_train.txt
+panda70m_eval.txt
+results/
+wandb/
+*.ckpt
+*.pth
+*.safetensors
+
+# Logs
+*.log
+/tmp/
+
+# Local Python venv
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
